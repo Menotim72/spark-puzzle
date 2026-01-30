@@ -1,7 +1,7 @@
 # Sparks Puzzle Game
 
-This puzzle game is based on [a glowfic by
-þeremin](https://glowfic.com/posts/48517).
+This puzzle game is based on a magic system used by [þeremin in their
+glowfic](https://glowfic.com/posts/48517).
 
 You have a certain number of "slots", each of which can hold a "spark". Sparks
 have numerical "levels". Left-click on an empty slot to make a spark of level 1.
