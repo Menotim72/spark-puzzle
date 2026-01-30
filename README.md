@@ -1,6 +1,6 @@
 # Sparks Puzzle Game
 
-This puzzle game is based on a magic system used by [þeremin in their
+This puzzle game is based on a magic system used by þeremin in [their
 glowfic](https://glowfic.com/posts/48517).
 
 You have a certain number of "slots", each of which can hold a "spark". Sparks
