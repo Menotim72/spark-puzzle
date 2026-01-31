@@ -1,0 +1,12 @@
+<svg height="120" width="120" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    text {
+      font-family: "Nimbus Sans", sans;
+      font-weight: bold;
+      fill: #A67B1B;
+    }
+  </style>
+  <circle r="54" cx="60" cy="60" fill="pink" stroke="#A67B1B" stroke-width="12"/>
+    <text x="60" y="60" text-anchor="middle" dominant-baseline="middle"
+          font-size="80px">7</text>
+</svg>

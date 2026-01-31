@@ -3,7 +3,7 @@
     text {
       font-family: "Nimbus Sans", sans;
       font-weight: bold;
-      color: black;
+      fill: black;
     }
   </style>
   <circle r="54" cx="60" cy="60" fill="blue" stroke="black" stroke-width="12"/>

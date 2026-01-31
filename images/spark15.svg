@@ -1,0 +1,25 @@
+<svg height="120" width="120" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    text {
+      font-family: "Nimbus Sans", sans;
+      font-weight: bold;
+      fill: navy;
+    }
+    polygon, line {
+      fill: none;
+      stroke: green;
+      stroke-width: 3;
+    }
+  </style>
+  <circle r="54" cx="60" cy="60" fill="lightgreen" stroke="navy" stroke-width="12"/>
+  <!-- <polygon points="95,60 78,90 43,90 25,60 42,30 78,30"/> -->
+  <polygon points="90,60 75,86 45,86 30,60 45,34 75,34"/>
+  <line x1="90" y1="60" x2="108" y2="60"/>
+  <line x1="75" y1="86" x2="84" y2="102"/>
+  <line x1="45" y1="86" x2="36" y2="102"/>
+  <line x1="30" y1="60" x2="12" y2="60"/>
+  <line x1="45" y1="34" x2="36" y2="18"/>
+  <line x1="75" y1="34" x2="84" y2="18"/>
+  <text x="60" y="60" text-anchor="middle" dominant-baseline="middle"
+	font-size="80px">15</text>
+</svg>

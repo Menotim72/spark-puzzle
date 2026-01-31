@@ -8,7 +8,7 @@ SIDEBAR_WIDTH = 355
 FONT_SIZE = 24
 MAX_INLINE_DESCRIPTION_LENGTH = 14
 MAX_DESCRIPTION_LENGTH = 25
-IMAGES = 5
+IMAGES = 18 
 MAX_SLOTS = 12
 
 
@@ -162,7 +162,7 @@ class Board:
                 self.sparks[sel] = (self.base_level, ())
         elif right and not self.holding_right and sel is not None:
             # right-clicked on a slot, disassemble or delete the spark
-            if not self.sparks[sel][1]:
+            if not self.sparks[sel][1] or self.sparks[sel][0] == self.base_level:
                 self.sparks[sel] = (0, ())
             elif len(self.sparks[sel][1]) <= slots_left + 1:
                 comps = self.sparks[sel][1]
